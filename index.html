@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>PAYMENT JB PREMIUM</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:Arial, sans-serif;
+}
+
+body{
+    background:#0f0f0f;
+    color:white;
+    padding:20px;
+}
+
+.container{
+    max-width:400px;
+    margin:auto;
+}
+
+.card{
+    background:#1a1a1a;
+    border-radius:20px;
+    padding:20px;
+    margin-bottom:20px;
+    box-shadow:0 0 15px rgba(0,255,255,0.2);
+}
+
+.title{
+    text-align:center;
+    font-size:28px;
+    font-weight:bold;
+    color:cyan;
+    margin-bottom:10px;
+}
+
+.subtitle{
+    text-align:center;
+    color:#aaa;
+    margin-bottom:20px;
+}
+
+.payment-box{
+    background:#111;
+    padding:15px;
+    border-radius:15px;
+    margin-top:15px;
+    border:1px solid cyan;
+}
+
+.payment-box h3{
+    color:cyan;
+    margin-bottom:10px;
+}
+
+.fee-list{
+    margin-top:10px;
+}
+
+.fee-item{
+    background:#161616;
+    padding:12px;
+    border-radius:12px;
+    margin-bottom:10px;
+    display:flex;
+    justify-content:space-between;
+    border:1px solid #333;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:12px;
+    background:cyan;
+    color:black;
+    font-weight:bold;
+    cursor:pointer;
+    margin-top:10px;
+}
+
+button:hover{
+    background:white;
+}
+
+.footer{
+    text-align:center;
+    color:#777;
+    margin-top:20px;
+    font-size:14px;
+}
+
+img{
+    width:80%;
+    border-radius:15px;
+    margin-top:10px;
+}
+</style>
+</head>
+<body>
+
+<div class="container">
+
+<div class="card">
+<div class="title">PAYMENT ZARZ SHOUKA</div>
+<div class="subtitle">FAST RESPON • AMAN • TERPERCAYA</div>
+
+<div class="payment-box">
+<h3>PAYMENT</h3>
+
+<p><b>DANA :</b> 087887543700</p>
+<p><b>QRIS :</b> SCRENSHOT / CLICK</p>
+
+<!-- GANTI LINK FOTO QRIS -->
+<a href="https://ibb.co.com/dwRWmsHk"><img src="https://i.ibb.co.com/21TnZ0pc/qr-ID1025416390363-26-02-26-177209950-1772099516367.jpg" alt="qr-ID1025416390363-26-02-26-177209950-1772099516367" border="0"></a>
+
+<button onclick="salinDana()">SALIN NOMOR DANA</button>
+
+</div>
+</div>
+
+<div class="card">
+<h3 style="color:cyan; margin-bottom:15px;">LIST FEE MC / HARGA BARANG</h3>
+
+<div class="fee-list">
+
+<div class="fee-item">
+<span>LIST FEE MC ALL NOMINAL</span>
+<span>Rp 2.000</span>
+</div>
+
+<div class="fee-item">
+<span>PT PANEL JASTEB</span>
+<span>Rp 10.000</span>
+</div>
+
+<div class="fee-item">
+<span>JASA BIKIN WEB</span>
+<span>Rp 5.000</span>
+</div>
+
+</div>
+</div>
+
+<div class="card">
+<h3 style="color:cyan; margin-bottom:10px;">INFORMASI</h3>
+
+<p>• KIRIM BUKTI SETELAH TRANSFER</p>
+<p>• PROSES CEPAT</p>
+<p>• NO SPAM</p>
+<p>• FAST RESPON</p>
+
+<button onclick="hubungiWA()">HUBUNGI ADMIN</button>
+
+</div>
+
+<div class="footer">
+© BY ZARZ SHOUKA
+</div>
+
+</div>
+
+<script>
+function salinDana(){
+navigator.clipboard.writeText("087887543700");
+alert("Nomor DANA berhasil disalin!");
+}
+
+function hubungiWA(){
+window.location.href="https://wa.me/6283160373979";
+}
+</script>
+
+</body>
+</html>
